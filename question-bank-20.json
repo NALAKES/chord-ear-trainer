@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "name": "Chord Progression Ear Training 20",
+  "exportedAt": "2026-03-20T00:00:00.000Z",
+  "questions": [
+    {
+      "id": 1,
+      "keyLabel": "C 调",
+      "category": "和弦进行",
+      "level": "六级",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Am-Em-F-G-C-G-C",
+      "options": [
+        "Am-Em-F-G-C-G-C",
+        "Am-Em-F-C-Dm-G-C",
+        "Am-C-Dm-G-C-Dm-G",
+        "Am-F-C-G-C-G-C"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 2,
+      "keyLabel": "C 调",
+      "category": "和弦进行",
+      "level": "六级",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Am-F-C-G-C-G-C",
+      "options": [
+        "Am-C-Dm-G-C-Dm-G",
+        "Am-F-C-G-C-G-C",
+        "Am-Em-F-G-C-G-C",
+        "Am-Em-F-C-Dm-G-C"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 3,
+      "keyLabel": "C 调",
+      "category": "和弦进行",
+      "level": "七级",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Am-Em-F-C-Dm-G-C",
+      "options": [
+        "Am-Em-F-C-Dm-G-C",
+        "Am-F-C-G-C-G-C",
+        "Am-C-Dm-G-C-Dm-G",
+        "Am-Em-F-G-C-G-C"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 4,
+      "keyLabel": "C 调",
+      "category": "和弦进行",
+      "level": "七级",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Am-C-Dm-G-C-Dm-G",
+      "options": [
+        "Am-F-C-G-C-G-C",
+        "Am-Em-F-G-C-G-C",
+        "Am-Em-F-C-Dm-G-C",
+        "Am-C-Dm-G-C-Dm-G"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 5,
+      "keyLabel": "G 调",
+      "category": "和弦进行",
+      "level": "六级",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Em-C-G-D-G-D-G",
+      "options": [
+        "Em-Bm-C-D-G-D-G",
+        "Em-C-G-D-G-D-G",
+        "Em-C-Am-D-G-C-D",
+        "Em-G-Am-D-G-Am-D"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 6,
+      "keyLabel": "G 调",
+      "category": "和弦进行",
+      "level": "七级",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Em-Bm-C-D-G-D-G",
+      "options": [
+        "Em-C-Am-D-G-C-D",
+        "Em-G-Am-D-G-Am-D",
+        "Em-C-G-D-G-D-G",
+        "Em-Bm-C-D-G-D-G"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 7,
+      "keyLabel": "G 调",
+      "category": "和弦进行",
+      "level": "进阶",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Em-C-Am-D-G-C-D",
+      "options": [
+        "Em-C-Am-D-G-C-D",
+        "Em-C-G-D-G-D-G",
+        "Em-Bm-C-D-G-D-G",
+        "Em-G-Am-D-G-Am-D"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 8,
+      "keyLabel": "G 调",
+      "category": "和弦进行",
+      "level": "进阶",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Em-G-Am-D-G-Am-D",
+      "options": [
+        "Em-C-G-D-G-D-G",
+        "Em-G-Am-D-G-Am-D",
+        "Em-Bm-C-D-G-D-G",
+        "Em-C-Am-D-G-C-D"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 9,
+      "keyLabel": "F 调",
+      "category": "和弦进行",
+      "level": "六级",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Dm-Bb-F-C-F-C-F",
+      "options": [
+        "Dm-Bb-F-Am-Bb-C-F",
+        "Dm-F-Gm-C-F-Gm-C",
+        "Dm-Bb-F-C-F-C-F",
+        "Dm-Am-Bb-C-F-Bb-C"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 10,
+      "keyLabel": "F 调",
+      "category": "和弦进行",
+      "level": "七级",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Dm-Am-Bb-C-F-Bb-C",
+      "options": [
+        "Dm-Am-Bb-C-F-Bb-C",
+        "Dm-Bb-F-C-F-C-F",
+        "Dm-F-Gm-C-F-Gm-C",
+        "Dm-Bb-F-Am-Bb-C-F"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 11,
+      "keyLabel": "F 调",
+      "category": "和弦进行",
+      "level": "进阶",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Dm-F-Gm-C-F-Gm-C",
+      "options": [
+        "Dm-Bb-F-C-F-C-F",
+        "Dm-Bb-F-Am-Bb-C-F",
+        "Dm-Am-Bb-C-F-Bb-C",
+        "Dm-F-Gm-C-F-Gm-C"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 12,
+      "keyLabel": "F 调",
+      "category": "和弦进行",
+      "level": "进阶",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Dm-Bb-F-Am-Bb-C-F",
+      "options": [
+        "Dm-Am-Bb-C-F-Bb-C",
+        "Dm-Bb-F-C-F-C-F",
+        "Dm-Bb-F-Am-Bb-C-F",
+        "Dm-F-Gm-C-F-Gm-C"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 13,
+      "keyLabel": "D 调",
+      "category": "和弦进行",
+      "level": "六级",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Bm-G-D-A-D-A-D",
+      "options": [
+        "Bm-F#m-G-A-D-A-D",
+        "Bm-G-D-A-D-A-D",
+        "Bm-G-Em-A-D-G-A",
+        "Bm-D-Em-A-D-Em-A"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 14,
+      "keyLabel": "D 调",
+      "category": "和弦进行",
+      "level": "七级",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Bm-F#m-G-A-D-A-D",
+      "options": [
+        "Bm-G-D-A-D-A-D",
+        "Bm-D-Em-A-D-Em-A",
+        "Bm-F#m-G-A-D-A-D",
+        "Bm-G-Em-A-D-G-A"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 15,
+      "keyLabel": "D 调",
+      "category": "和弦进行",
+      "level": "进阶",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Bm-G-Em-A-D-G-A",
+      "options": [
+        "Bm-G-Em-A-D-G-A",
+        "Bm-F#m-G-A-D-A-D",
+        "Bm-D-Em-A-D-Em-A",
+        "Bm-G-D-A-D-A-D"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 16,
+      "keyLabel": "D 调",
+      "category": "和弦进行",
+      "level": "进阶",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "Bm-D-Em-A-D-Em-A",
+      "options": [
+        "Bm-G-D-A-D-A-D",
+        "Bm-F#m-G-A-D-A-D",
+        "Bm-G-Em-A-D-G-A",
+        "Bm-D-Em-A-D-Em-A"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": 17,
+      "keyLabel": "A 调",
+      "category": "和弦进行",
+      "level": "六级",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "F#m-D-A-E-A-E-A",
+      "options": [
+        "F#m-D-A-E-A-E-A",
+        "F#m-C#m-D-E-A-E-A",
+        "F#m-D-Bm-E-A-D-E",
+        "F#m-A-Bm-E-A-Bm-E"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": 18,
+      "keyLabel": "A 调",
+      "category": "和弦进行",
+      "level": "七级",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "F#m-C#m-D-E-A-E-A",
+      "options": [
+        "F#m-D-A-E-A-E-A",
+        "F#m-A-Bm-E-A-Bm-E",
+        "F#m-C#m-D-E-A-E-A",
+        "F#m-D-Bm-E-A-D-E"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": 19,
+      "keyLabel": "A 调",
+      "category": "和弦进行",
+      "level": "进阶",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "F#m-D-Bm-E-A-D-E",
+      "options": [
+        "F#m-C#m-D-E-A-E-A",
+        "F#m-D-Bm-E-A-D-E",
+        "F#m-A-Bm-E-A-Bm-E",
+        "F#m-D-A-E-A-E-A"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 20,
+      "keyLabel": "A 调",
+      "category": "和弦进行",
+      "level": "进阶",
+      "instruction": "聆听和弦进行，判断是什么级数",
+      "progression": "F#m-A-Bm-E-A-Bm-E",
+      "options": [
+        "F#m-D-A-E-A-E-A",
+        "F#m-C#m-D-E-A-E-A",
+        "F#m-A-Bm-E-A-Bm-E",
+        "F#m-D-Bm-E-A-D-E"
+      ],
+      "correctIndex": 2
+    }
+  ]
+}
