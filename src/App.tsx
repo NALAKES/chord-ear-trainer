@@ -1086,6 +1086,7 @@ function App() {
   }
 
   const restartRound = () => {
+    stopActiveOsc()
     setAnswers({})
     setCurrentIndex(0)
     setQuestionOrder(
@@ -1116,9 +1117,14 @@ function App() {
     setQuestionOrder(buildRoundOrder(eligibleIndices, ROUND_SIZE, shuffleMode, questionBank, nextPreference))
   }
 
-  const goPrev = () => setCurrentIndex((prev) => Math.max(prev - 1, 0))
-  const goNext = () => setCurrentIndex((prev) => Math.min(prev + 1, orderedQuestions.length - 1))
-
+  const goPrev = () => {
+    stopActiveOsc()
+    setCurrentIndex((prev) => Math.max(prev - 1, 0))
+  }
+  const goNext = () => {
+    stopActiveOsc()
+    setCurrentIndex((prev) => Math.min(prev + 1, orderedQuestions.length - 1))
+  }
   const handleNext = () => {
     if (isLastQuestion && hasAnsweredCurrent) {
       restartRound()
