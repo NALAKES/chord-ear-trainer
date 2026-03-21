@@ -1126,7 +1126,6 @@ function App() {
     setCurrentIndex((prev) => Math.min(prev + 1, orderedQuestions.length - 1))
   }
   const handleNext = () => {
-    stopActiveOsc()
     if (isLastQuestion && hasAnsweredCurrent) {
       restartRound()
       return
